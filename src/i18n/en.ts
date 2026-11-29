@@ -114,6 +114,17 @@ export const en: SiteCopy = {
         paragraphs: ['Development of custom Drupal modules'],
         note: 'Drupal, MySQL, PHP',
       },
+      {
+        id: 'laurent-perazza',
+        accent: 'coral',
+        title: 'Laurent Perazza',
+        href: 'https://laurentperazza.art',
+        link: 'laurentperazza.art',
+        paragraphs: [
+          'Artist showcase on Shopify: each artwork has a status and a price-request form, in French and English. Sales by invoice and bank transfer, with no cart or online payment.',
+        ],
+        note: 'Shopify, Liquid',
+      },
     ],
   },
   background: {

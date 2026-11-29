@@ -114,6 +114,17 @@ export const nl: SiteCopy = {
         paragraphs: ['Ontwikkeling van Drupal-modules op maat'],
         note: 'Drupal, MySQL, PHP',
       },
+      {
+        id: 'laurent-perazza',
+        accent: 'coral',
+        title: 'Laurent Perazza',
+        href: 'https://laurentperazza.art',
+        link: 'laurentperazza.art',
+        paragraphs: [
+          'Vitrinesite voor een kunstenaar op Shopify: elk werk heeft een status en een formulier om de prijs aan te vragen, in het Frans en het Engels. Verkoop via factuur en overschrijving, zonder winkelmandje of online betaling.',
+        ],
+        note: 'Shopify, Liquid',
+      },
     ],
   },
   background: {

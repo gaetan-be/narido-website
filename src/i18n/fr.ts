@@ -114,6 +114,17 @@ export const fr: SiteCopy = {
         paragraphs: ['Développement de modules Drupal sur mesure'],
         note: 'Drupal, MySQL, PHP',
       },
+      {
+        id: 'laurent-perazza',
+        accent: 'coral',
+        title: 'Laurent Perazza',
+        href: 'https://laurentperazza.art',
+        link: 'laurentperazza.art',
+        paragraphs: [
+          'Site vitrine d’artiste sur Shopify : fiches d’œuvres avec statut, demande de prix, bilingue français / anglais. Vente par facture et virement, sans panier ni paiement en ligne.',
+        ],
+        note: 'Shopify, Liquid',
+      },
     ],
   },
   background: {
