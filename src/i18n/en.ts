@@ -125,6 +125,17 @@ export const en: SiteCopy = {
         ],
         note: 'Shopify, Liquid',
       },
+      {
+        id: 'splatduo',
+        accent: 'sunflower',
+        title: 'SplatDuo',
+        href: 'https://apps.apple.com/us/app/splatduo/id6833414645',
+        link: 'App Store',
+        paragraphs: [
+          'Our own iPhone game, published on the App Store by Narido: squash bugs crawling across a newspaper page, with stereo sound and haptics, and an extra mode for foldable iPhones. Built to learn the full App Store release process end to end, and for the fun of it. No ads, no account, no data collected.',
+        ],
+        note: 'iOS, App Store',
+      },
     ],
   },
   background: {

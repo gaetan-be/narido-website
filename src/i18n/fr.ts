@@ -125,6 +125,17 @@ export const fr: SiteCopy = {
         ],
         note: 'Shopify, Liquid',
       },
+      {
+        id: 'splatduo',
+        accent: 'sunflower',
+        title: 'SplatDuo',
+        href: 'https://apps.apple.com/us/app/splatduo/id6833414645',
+        link: 'App Store',
+        paragraphs: [
+          'Notre propre jeu iPhone, publié sur l’App Store par Narido : écraser les insectes qui traversent une page de journal, avec son stéréo et retour haptique, et un mode spécial pour les iPhone pliables. Fait pour maîtriser toute la publication sur l’App Store de bout en bout, et pour le plaisir. Sans pub, sans compte, aucune donnée collectée.',
+        ],
+        note: 'iOS, App Store',
+      },
     ],
   },
   background: {

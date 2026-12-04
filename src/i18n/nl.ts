@@ -125,6 +125,17 @@ export const nl: SiteCopy = {
         ],
         note: 'Shopify, Liquid',
       },
+      {
+        id: 'splatduo',
+        accent: 'sunflower',
+        title: 'SplatDuo',
+        href: 'https://apps.apple.com/us/app/splatduo/id6833414645',
+        link: 'App Store',
+        paragraphs: [
+          'Onze eigen iPhone-game, door Narido op de App Store gepubliceerd: plet de insecten die over een krantenpagina kruipen, met stereogeluid en haptische feedback, en een extra modus voor opvouwbare iPhones. Gemaakt om het volledige publicatieproces op de App Store onder de knie te krijgen, en voor het plezier. Geen advertenties, geen account, geen gegevens verzameld.',
+        ],
+        note: 'iOS, App Store',
+      },
     ],
   },
   background: {
